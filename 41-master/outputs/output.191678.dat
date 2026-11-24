@@ -1,0 +1,28 @@
+Dimensions         : 720x720x240
+Dimensions         : 120*6x120*6x48*5
+Radius of Ring      : 40
+distance b/w rings  : 2
+perturbationaAmplitd: 2
+perturbationaWaveNo : 18
+Re                  : 1600
+U_O                 : 0.0271522
+kinVisc             : 0.00015625
+Ma                  : 0.05
+beta                : 0.998941
+dt                  : 1
+convectionTime      : 26517.2
+f2gFactor           : 0.00105857
+
+visc                : 0.00015625
+body force          : 0
+Centre of First Ring      : (356.25,356.25,76.5)
+Centre of second Ring     : (356.25,356.25,156.5)
+18 October 2024 11:17:45 PM
+18 October 2024 11:17:46 PM
+0               1        0.294896     8.18648e-05             600             600     1.66143e-28               0
+18 October 2024 11:19:29 PM
+0.00377114               1        0.294896     6.61111e-05             600             600     1.82917e-06               0
+18 October 2024 11:21:18 PM
+0.00754227               1        0.294896     7.50028e-05             600             600       1.821e-06               0
+18 October 2024 11:23:07 PM
+0.0113134               1        0.294896     6.61854e-05             600             600     1.82951e-06               0

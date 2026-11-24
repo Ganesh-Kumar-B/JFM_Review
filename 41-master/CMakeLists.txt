@@ -1,0 +1,88 @@
+cmake_minimum_required(VERSION 3.16)
+project(updateCode_MPI_folders_alignas)
+
+set(CMAKE_CXX_FLAGS "-mavx -DAVX")
+
+set(CMAKE_CXX_STANDARD 14)
+
+include_directories(main)
+include_directories(src)
+include_directories(src/advection)
+include_directories(src/boundaryConditions)
+include_directories(src/boundaryConditions/bounceback)
+include_directories(src/collide)
+include_directories(src/communication)
+include_directories(src/equilibrium)
+include_directories(src/etc)
+include_directories(src/geometry)
+include_directories(src/grid)
+include_directories(src/initialConditions)
+include_directories(src/io)
+include_directories(src/lattice)
+include_directories(src/utilities)
+
+add_executable(updateCode_MPI_folders_alignas
+        main/main.C
+        src/advection/advection41.C
+        src/advection/advection41.h
+        src/boundaryConditions/bounceback/bounceBack41_withForce.C
+        src/boundaryConditions/bounceback/bounceBack41_withForce.h
+        src/boundaryConditions/bounceback/bounceback_list.C
+        src/boundaryConditions/bounceback/bounceback_list.h
+        src/boundaryConditions/bounceback/diffuse41.C
+        src/boundaryConditions/bounceback/diffuse41.h
+        src/boundaryConditions/bounceback/diffuseBounceBack41_withForce.C
+        src/boundaryConditions/bounceback/diffuseBounceBack41_withForce.h
+        src/boundaryConditions/boundaryCondition.C
+        src/boundaryConditions/boundaryCondition.h
+        src/boundaryConditions/gridBCC3DPeriodic.h
+        src/boundaryConditions/inletOutlet.C
+        src/boundaryConditions/inletOutlet.h
+        src/collide/collide41.C
+        src/collide/collide41.h
+        src/collide/collide41_helper.C
+        src/collide/collide41_helper.h
+        src/collide/collide41_SIMD.C
+        src/collide/collide41_SIMD.h
+        src/communication/send_recv_41.C
+        src/communication/send_recv_41.h
+        src/communication/ioStreamGrid.C
+        src/communication/ioStreamGrid.h
+        src/communication/ioStreamGrid_noise.C
+        src/communication/ioStreamGrid_noise.h
+        src/communication/pack41.C
+        src/communication/pack41.h
+        src/communication/communication41.C
+        src/communication/communication41.h
+        src/communication/partial_send_recv_41.C
+        src/communication/partial_send_recv_41.h
+        src/communication/partial_pack41.C
+        src/communication/partial_pack41.h
+        src/communication/procInfo3D.C
+        src/communication/procInfo3D.h
+        src/equilibrium/equilibrium41.C
+        src/equilibrium/equilibrium41.h
+        src/etc/paniniAliases.h
+        src/etc/simdHelper.h
+        src/geometry/marker.C
+        src/geometry/marker.h
+        src/geometry/marker_list.C
+        src/geometry/marker_list.h
+        src/grid/gridBCC3DBasic.h
+        src/grid/latticeDescriptor.h
+        src/initialConditions/initialConditions.C
+        src/initialConditions/initialConditions.h
+        src/io/pvts.C
+        src/io/pvts.h
+        src/io/restart.C
+        src/io/restart.h
+        src/lattice/D3RQ41.C
+        src/lattice/D3RQ41.h
+        src/utilities/cp.C
+        src/utilities/cp.h
+        src/utilities/noiseFunctions.C
+        src/utilities/noiseFunctions.h
+        src/utilities/perlinNoise.C
+        src/utilities/perlinNoise.h
+        src/communication/partialCommunication41.C
+        src/communication/partialCommunication41.h)

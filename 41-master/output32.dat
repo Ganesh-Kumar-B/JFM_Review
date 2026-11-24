@@ -1,0 +1,17 @@
+Dimensions         : 396x396x240
+Dimensions         : 66*6x66*6x48*5
+Re                  : 500
+U_O                 : 0.0271522
+kinVisc             : 3.80756e-05
+Ma                  : 0.05
+beta                : 0.999742
+dt                  : 1
+convectionTime      : 14584.5
+f2gFactor           : 0.000258164
+
+visc                : 3.80756e-05
+body force          : 0
+12 October 2024 12:09:35 PM
+12 October 2024 12:09:37 PM
+0          1.0303        0.303833     8.91147e-07         618.182         618.182     1.28439e-12               0
+Executed

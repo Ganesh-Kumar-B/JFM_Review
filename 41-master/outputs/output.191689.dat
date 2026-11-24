@@ -1,0 +1,203 @@
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Dimensions         : 1440x1440x1600
+Dimensions         : 240*6x240*6x320*5
+Radius of Ring      : 80
+distance b/w rings  : 8
+perturbationaAmplitd: 0
+perturbationaWaveNo : 15
+Re                  : 1500
+U_O                 : 0.0271522
+kinVisc             : 0.000166667
+Ma                  : 0.05
+beta                : 0.998871
+dt                  : 1
+convectionTime      : 53034.4
+f2gFactor           : 0.00112906
+
+visc                : 0.000166667
+body force          : 0
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Name of the files:  just
+Centre of First Ring      : (716.25,716.25,476.5)
+Centre of second Ring     : (716.25,716.25,1116.5)
+-------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+-------------------------------------------------------

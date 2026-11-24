@@ -1,0 +1,3 @@
+p 'enst.txt' u 1:7 w lp t "LB", 'output.data' u 1:7 w lp t "Serial ent",'1024_PS_1e3.dat' u 1:2 w p ps 1.5 pt 7 t "PS",'output_ent.data' u 1:7 w lp t "SIMD"
+pause 3
+reread

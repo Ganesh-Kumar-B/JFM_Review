@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="updateCode_MPI_folders_alignas"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="updateCode_MPI_folders_alignas">
+				<Option output="/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/updateCode_MPI_folders_alignas" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/main"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/advection"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/collide"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/communication"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/equilibrium"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/etc"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/geometry"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/grid"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/initialConditions"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/io"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/lattice"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/utilities"/>
+					<Add directory="/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi"/>
+					<Add directory="/usr/lib/x86_64-linux-gnu/openmpi/include"/>
+					<Add directory="/usr/include/c++/9"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/9"/>
+					<Add directory="/usr/include/c++/9/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/9/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 updateCode_MPI_folders_alignas"/>
+					<CompileFile command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="updateCode_MPI_folders_alignas/fast">
+				<Option output="/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/updateCode_MPI_folders_alignas" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/main"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/advection"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/collide"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/communication"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/equilibrium"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/etc"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/geometry"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/grid"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/initialConditions"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/io"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/lattice"/>
+					<Add directory="/home/praveen/updateCode_MPI_folders_alignas/src/utilities"/>
+					<Add directory="/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi"/>
+					<Add directory="/usr/lib/x86_64-linux-gnu/openmpi/include"/>
+					<Add directory="/usr/include/c++/9"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/9"/>
+					<Add directory="/usr/include/c++/9/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/9/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 updateCode_MPI_folders_alignas/fast"/>
+					<CompileFile command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j24 -f &quot;/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/main/main.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/advection/advection41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/advection/advection41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/bounceBack41_withForce.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/bounceBack41_withForce.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/bounceback_list.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/bounceback_list.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/diffuse41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/diffuse41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/diffuseBounceBack41_withForce.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/bounceback/diffuseBounceBack41_withForce.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/boundaryCondition.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/boundaryCondition.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/gridBCC3DPeriodic.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/inletOutlet.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/boundaryConditions/inletOutlet.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/collide/collide41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/collide/collide41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/collide/collide41_SIMD.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/collide/collide41_SIMD.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/collide/collide41_helper.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/collide/collide41_helper.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/communication41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/communication41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/ioStreamGrid.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/ioStreamGrid.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/ioStreamGrid_noise.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/ioStreamGrid_noise.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/pack41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/pack41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/partialCommunication41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/partialCommunication41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/partial_pack41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/partial_pack41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/partial_send_recv_41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/partial_send_recv_41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/procInfo3D.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/procInfo3D.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/send_recv_41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/communication/send_recv_41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/equilibrium/equilibrium41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/equilibrium/equilibrium41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/etc/paniniAliases.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/etc/simdHelper.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/geometry/marker.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/geometry/marker.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/geometry/marker_list.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/geometry/marker_list.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/grid/gridBCC3DBasic.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/grid/latticeDescriptor.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/initialConditions/initialConditions.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/initialConditions/initialConditions.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/io/pvts.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/io/pvts.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/io/restart.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/io/restart.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/lattice/D3RQ41.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/lattice/D3RQ41.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/utilities/cp.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/utilities/cp.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/utilities/noiseFunctions.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/utilities/noiseFunctions.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/utilities/perlinNoise.C">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/src/utilities/perlinNoise.h">
+			<Option target="updateCode_MPI_folders_alignas"/>
+		</Unit>
+		<Unit filename="/home/praveen/updateCode_MPI_folders_alignas/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

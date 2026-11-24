@@ -1,0 +1,3 @@
+/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/praveen/updateCode_MPI_folders_alignas/cmake-build-debug/CMakeFiles/updateCode_MPI_folders_alignas.dir
