@@ -1,0 +1,23 @@
+Dimensions         : 240x240x160
+Dimensions         : 120*2x120*2x160*1
+Radius of Ring      : 40
+distance b/w rings  : 2
+perturbationaAmplitd: 0
+perturbationaWaveNo : 18
+sigma0              : 4
+vortexCoreRatio     : 1
+Circulation         : 0.543044
+axial distance      : 0
+Re                  : 1200
+U_O                 : 0.0135761
+kinVisc             : 0.000452536
+Ma                  : 0.025
+beta                : 0.99694
+dt                  : 1
+convectionTime      : 17678.1
+f2gFactor           : 0.00305973
+
+visc                : 0.000452536
+body force          : 0
+Centre of First Ring : (116.25,116.25,36.5)
+Centre of Second Ring : (116.25,116.25,116.5)
